@@ -27,7 +27,7 @@ if(t[2])return["l",t[2].slice(1,-1).replaceAll('""','"')];
 if(t[3]){const[r,n=r]=t[3].replaceAll("$","").split(":").map(y);
 return["g",{c1:d.min(r[0],n[0]),r1:d.min(r[1],n[1]),c2:d.max(r[0],n[0]),r2:d.max(r[1],n[1])},r==n]}
 if(t[4]){const r=t[4].toUpperCase();
-if(o("(")){const t=[];for(e++;!o(")");o(",")&&e++)t.push(s(1));return e++, ["f",r,t]}
+if(o("(")){const t=[];for(e++;!o(")");o(",")&&e++)t.push(s(1));return e++,["f",r,t]}
 return"TRUE"==r||"FALSE"==r?["l","TRUE"==r]:["w",r]}
 const n=s(1);return e++,n};
 return s(1)}
@@ -91,7 +91,7 @@ case"p":{const r=U(O(t[1]));return p(r)?r:r/100}
 case"f":{const r=x[t[1]];return r?r(t[2]):l}
 case"b":return function(t,r,n){
 if("&"==t){const t=m(r);if(p(t))return t;const e=m(n);return p(e)?e:t+e}
-if("=<>" .includes(t[0])){if(p(r))return r;if(p(n))return n;
+if("=<>".includes(t[0])){if(p(r))return r;if(p(n))return n;
 const e=S(r,n);return{"=":0==e,"<>":0!=e,"<":e<0,">":e>0,"<=":e<=0,">=":e>=0}[t]}
 const e=U(r);if(p(e))return e;const o=U(n);if(p(o))return o;
 if("^"==t){if(0==e&&0==o)return i;if(0==e&&o<0)return u;
